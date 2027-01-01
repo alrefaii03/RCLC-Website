@@ -1,0 +1,153 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8FAFC;
+    color: #333333;
+    margin: 0;
+}
+
+header {
+    background-color: #1E3A5F;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background-color: #EAF4FF;
+    padding: 30px;
+    text-align: center;
+}
+
+.hero h1 {
+    color: #1E3A5F;
+}
+
+.hero img {
+    width: 300px;
+    max-width: 100%;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1E3A5F;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+section {
+    padding: 30px;
+}
+
+h1, h2, h3 {
+    color: #1E3A5F;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    padding: 15px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.contact-box {
+    background-color: #EAF4FF;
+    padding: 25px;
+    text-align: center;
+}
+
+.contact-layout {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-info,
+.contact-form {
+    background-color: white;
+    border: 1px solid #dddddd;
+    padding: 20px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border: 2px solid #1E3A5F;
+    outline: none;
+}
+
+a:focus,
+button:focus {
+    outline: 2px solid #333333;
+}
+
+.contact-form button {
+    background-color: #1E3A5F;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #1E3A5F;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+}
